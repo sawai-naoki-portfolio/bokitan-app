@@ -200,3 +200,8 @@ flutter build appbundle --release --dart-define-from-file=dart_defines.json
 
 > **Note**
 > iOS 版の AdMob 設定（`ios/Runner/Info.plist` の `GADApplicationIdentifier`）は、現在 Google 公式のテスト用アプリ ID のままです。iOS を配信する際は AdMob で発行した iOS 用アプリ ID と広告ユニット ID に差し替えてください。
+
+
+## ライセンス (License)
+
+閲覧のための公開です。著作権は作者（澤井直輝）にあり、無断での複製・改変・再配布・利用は認めていません。同梱フォント Murecho は SIL Open Font License 1.1 です（`assets/fonts/Murecho/OFL.txt`）。詳しくは [LICENSE](LICENSE) を参照してください。
